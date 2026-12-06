@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>On automating my job away — a blog to keep my friends posted</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css" />
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+  onload="renderMathInElement(document.body, {
+    delimiters: [
+      { left: '$$', right: '$$', display: true },
+      { left: '$',  right: '$',  display: false }
+    ]
+  })">
+</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="masthead">
+    <div class="masthead-inner">
+      <nav class="masthead-nav">
+        <a href="#"></a>
+        <a href="#"></a>
+        <a href="#"></a>
+      </nav>
+      <a class="masthead-logo" href="index.html">a blog to keep my friends posted</a>
+      <div class="masthead-right"></div>
+    </div>
+  </header>
+
+  <div class="breadcrumb">
+    <a href="index.html">Posts</a>
+    <span>/</span>
+    On automating my job away
+  </div>
+
+  <article>
+    <header class="post-header">
+      <div class="post-meta">
+        <span class="post-date">December 6, 2026</span>
+        <span class="tag">Gossip</span>
+      </div>
+      <h1 class="post-title">On automating my job away</h1>
+      <p class="post-subtitle">Damn.</p>
+    </header>
+
+    <div class="post-body">
+
+      <p>Friends, my dearest friends, I hope you are well. It’s been so long since I provided an update. It’s not that I have been busy <em>per se</em>, but I have been persistently worried—about PhD applications most notably but also work—prompting me to see writing a blog post as being a waste of time. But no more!</p>
+
+      <h2>What’s been giving me a persistent sense of worry?</h2>
+
+      <p>PhDs and AI. Both combined even, given how they overlap.</p>
+
+      <p>Why has AI worried me most? Because I think that my job is automatable, and in fact, I have had decent success automating it. Before going down this rabbit hole further, it’s worth clarifying what I do for a career.</p>
+
+      <p>At Morning Consult (MC), I’m an “Associate on the research and sample strategy team.” That’s a juiced up way of saying I field surveys, with my day to day encompassing setting the targeting for studies (think the general public versus IT decision makers), I field them (click a button on a website), monitor survey progress, and I occasionally intervene to speed up data collection. My job is easy, repeatable, and boring. To account for some of my boredom at work, I started programming my most dreadful tasks.</p>
+
+      <p>The programming itself was the most fun I was having at work. It was a puzzle without a standard operating procedure, and as I automated some aspects of my job, it gave me more time to automate other aspects of my job. At some point, though, I reached an upper bound on what tasks I could automate, given both my coding experience and the amount of time it would take to do certain tasks. So, I started to experiment with AI.</p>
+
+      <p>The short of what I did is that I wrote a script that pulls down all of the project context that you would need. That includes actual survey data, the questions posed in a study, and some other helpful bureaucratic and technical information. Once I had that data centralized in one place, I could easily run Claude and ChatGPT over it. Giving both instructions on how to navigate and contextualize the data, AI started effectively identifying issues with studies. That ranges from simply recognizing which were fielding slowly to more elaborate diagnoses of <em>why</em>. In fact, there have been several instances of AI flagging problems that would have otherwise cost thousands of dollars.</p>
+
+      <p>Once AI started to prove its ability in all of these capabilities, I then had it look back on everything that I had done to that point in terms of programming. How could I make scripts run faster and store data better? It then almost completely rewrote the script I had drafted, cutting its run time by three quarters, and reducing file size by 90%.</p>
+
+      <p>All told, AI has been able to do so many meaningful aspects of my job that much of day-to-day now is querying it and clicking buttons on an interface (that it will soon be able to interact with).</p>
+
+      <h2>What now?</h2>
+
+      <p>Automating your job away does give you a pretty strong feeling of obsolescence, especially when you realize that people higher up in your company are actively trying to automate huge portions of the extant work force. What’s especially dispiriting is that the AI-driven products MC is creating are vastly more compelling than what we currently make. They are faster, more dynamic, and easily accessible. In their Claude sessions, clients will soon be able to design, field, and interpret studies without needing a human from my company to mediate. It removes the middle man, making data both more immediate and less expensive.</p>
+
+      <p>Market research is not unique in how easily automatable it is. There are plenty of industries whose primary or secondary functions are interpreting data. Think accounts and actuaries, analysts at investment banks, data scientists, or business operations researchers (the latter two of which are being automated at MC). I even worry about academia. Recent studies have shown AI to be adept at developing research designs for social science research. Being able to do proof-based math, academics should also be able to apply it to game theoretic research. What comes of social science research, when you remove the social component to it?</p>
+
+      <blockquote>
+        Claude. 2027. "Algorithmic Persuasion at the Ballot Box: How AI-Generated Political Messaging Shapes Vote Choice and Turnout." <em>American Political Science Review</em> 120 (4): 1127–1149. <a href="https://doi.org/10.1017/S0003055426000412">https://doi.org/10.1017/S0003055426000412</a>.
+      </blockquote>
+
+      <p>In any case, I am content otherwise.</p>
+
+    </div>
+  </article>
+
+  <div class="post-nav">
+    <a href="index.html">← All posts</a>
+    <!--
+    <a href="/posts/NEXT-POST-SLUG.html">Next post →</a>
+    -->
+  </div>
+
+  <div class="comments-wrap">
+<script src="https://giscus.app/client.js"
+        data-repo="isthistheplace/a-blog-to-keep-my-friends-posted"
+        data-repo-id="R_kgDOSyWA9Q"
+        data-category="Comments"
+        data-category-id="DIC_kwDOSyWA9c4C-3jo"
+        data-mapping="pathname"
+        data-strict="0"
+        data-reactions-enabled="1"
+        data-emit-metadata="0"
+        data-input-position="bottom"
+        data-theme="light_high_contrast"
+        data-lang="en"
+        crossorigin="anonymous"
+        async>
+</script>
+  </div>
+
+  <footer>
+    &copy; 2026 Wyatt King &mdash; built with plain HTML (and Claude)
+  </footer>
+
+</body>
+</html>
